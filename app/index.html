@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon — Black Friday &amp; Cyber Monday deal finder</title>
+<meta name="description" content="42 real Black Friday and Cyber Monday deals, checked on 27 November 2026, each with its store, sale price, usual price, discount, check time, source and an honest is-it-really-a-deal signal.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday · 27 Nov — Cyber Monday · 30 Nov 2026</p>
+  <h1>Deal Beacon</h1>
+  <p class="tagline">Real deals, checked today — not inflated “was” prices. Every price below was read from a named deals source on 27 November 2026, with the source and check time on each card.</p>
+  <ol id="top-deals" class="top-deals" aria-label="Top three deals by discount"></ol>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="control-row">
+      <label>Search <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “vacuum”…" autocomplete="off"></label>
+      <label>Category
+        <select id="filter-category">
+          <option value="all">All categories</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="filter-store">
+          <option value="all">All stores</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="filter-discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="60">60% off or more</option>
+        </select>
+      </label>
+      <label>Deal signal
+        <select id="filter-signal">
+          <option value="all">All signals</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong price</option>
+          <option value="routine">Routine sale</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="new-low-first">New lows first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+        </select>
+      </label>
+      <button type="button" id="reset-filters">Reset</button>
+    </div>
+    <p id="count-line" class="count-line" aria-live="polite"></p>
+  </section>
+
+  <section id="board" class="board" aria-label="Deals"></section>
+
+  <section id="compare-tray" class="compare-tray" aria-label="Compare deals"></section>
+
+  <section class="how">
+    <h2>How to read a deal here</h2>
+    <ul>
+      <li><strong>New low</strong> — the lowest price ever tracked for that product.</li>
+      <li><strong>Strong price</strong> — a deep cut on a popular item, at or near its best price.</li>
+      <li><strong>Routine sale</strong> — a small or recurring cut; buy it for the product, not the discount.</li>
+    </ul>
+    <p>Prices move fast on Black Friday. Check the price at checkout before you order — the store’s price is the one that counts. Deals run through Cyber Monday, 30 November 2026, unless the store ends them sooner.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Beacon — a Black Friday &amp; Cyber Monday deal finder. 42 deals across 7 stores, checked 27 Nov 2026. Prices in US dollars. Store links open the store’s own search for that product. Built for the make.fun “Build the best real Black Friday deal finder” bounty.</p>
+</footer>
+</body>
+</html>
